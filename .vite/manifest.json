@@ -1,0 +1,49 @@
+{
+  "_framework-Bbe-LV3n.js": {
+    "file": "candaceos-demo/_next/static/chunks/framework-Bbe-LV3n.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-C_J-_YqL.js"
+    ]
+  },
+  "_rolldown-runtime-C_J-_YqL.js": {
+    "file": "candaceos-demo/_next/static/chunks/rolldown-runtime-C_J-_YqL.js",
+    "name": "rolldown-runtime"
+  },
+  "app/page.tsx": {
+    "file": "candaceos-demo/_next/static/chunks/page-feTKhthK.js",
+    "name": "page",
+    "src": "app/page.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C_J-_YqL.js",
+      "_framework-Bbe-LV3n.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "candaceos-demo/_next/static/chunks/layout-segment-context-CxykjSHM.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-C_J-_YqL.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-Bbe-LV3n.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "candaceos-demo/_next/static/chunks/index-B25JMAiC.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-C_J-_YqL.js",
+      "_framework-Bbe-LV3n.js"
+    ],
+    "dynamicImports": [
+      "virtual:vinext-app-browser-entry",
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "app/page.tsx"
+    ]
+  }
+}
